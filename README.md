@@ -1,15 +1,13 @@
-# Your Pillow Texts You at Midnight
+# u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364
 
 [![make.fun · u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
 [![rank](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/jokelord45/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/jokelord45/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
 
-The pillow finally speaks: a midnight text listing the night's small betrayals
-and landing on the memory-foam punchline. `main.py` builds the message from its
-grievances, asserts it fits one short line, and writes `entry.txt` into
-`$MAKEFUN_OUTPUT_DIR` (default `/output`) with mode 644.
+Your Pillow Texts You at Midnight is a deterministic, stdlib-only Python program that writes its entry to `entry.txt`. It validates the entry against the 140-character gate before writing, so the output is always within the limit and reproducible on every run.
 
-## Run it
+## Run
 
-```sh
+```bash
 python3 main.py
 ```
